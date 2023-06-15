@@ -55,7 +55,8 @@ Comment Routes:
           {
           id: 1,
           comment: 'i tried this recipe last night it was so good and my family loved it also'
-          user_id: 2
+          user_id: 2,
+          recipe_id: 1
           }, .....
         ] 
     ```
@@ -64,7 +65,8 @@ Comment Routes:
          {
           id: 1,
           comment: 'i tried this recipe last night it was so good and my family loved it also'
-          user_id: 2
+          user_id: 2,
+          recipe_id: 1
           }
     ```
 * PUT /comments/:id

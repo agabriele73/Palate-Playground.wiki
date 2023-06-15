@@ -1,7 +1,7 @@
 Recipe Routes:
 
 * GET /recipes
-  * ` Recipes: [
+  * ``` Recipes: [
            {
               id: 1,
               owner_id: 1,
@@ -14,9 +14,9 @@ Recipe Routes:
               steps_link: 'youtube.com'
               images: [image.url, ....]
            }....
-       ]`  
+       ] ```  
 * POST /recipes
-  * ` 
+  * ``` 
            {
               title: 'Chicken with Roasted Veggies',
               protein: 'Poultry',
@@ -27,9 +27,9 @@ Recipe Routes:
               steps_link: 'youtube.com'
               images: [image.url, ....]
            }
-    `
+    ```
 * PUT /recipes/:id
-  * ` 
+  * ``` 
            {
               title: 'Chicken with Roasted Veggetables',
               protein: 'Poultry',
@@ -40,36 +40,36 @@ Recipe Routes:
               steps_link: 'youtube.com'
               images: [image.url, ....]
            }
-    `
+    ```
 * DELETE /recipes/:id
   * ` { message: 'Successfully deleted' } `
 
 Comment Routes:
 
 * GET /comments
-  * ` Comments [
+  * ``` Comments [
           {
           id: 1,
           comment: 'i tried this recipe last night it was so good and my family loved it also'
           user_id: 2
           }, .....
-        ] `
+        ] ```
 * POST /comments
-  * `
+  * ```
          {
           id: 1,
           comment: 'i tried this recipe last night it was so good and my family loved it also'
           user_id: 2
           }
-    `
+    ```
 * PUT /comments/:id
-  * `
+  * ```
          {
           id: 1,
           comment: 'I tried this recipe last night it was so good and my family loved it also!!'
           user_id: 2
           }
-    ` 
+    ```
 * DELETE /comments/:id
   * ` { message: 'Successfully deleted' } ` 
 

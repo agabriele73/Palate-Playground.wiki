@@ -1,10 +1,12 @@
 Recipe Routes:
 
 * GET /recipes
-  * ``` Recipes: [
+  * ``` 
+  Recipes: [
            {
               id: 1,
               owner_id: 1,
+              bookmark_id: 1, /* if not part of book mark will be null */
               title: 'Chicken with Roasted Veggies',
               protein: 'Poultry',
               steps: 'first you want to start by cleaning up your chicken....',
@@ -47,13 +49,15 @@ Recipe Routes:
 Comment Routes:
 
 * GET /comments
-  * ``` Comments [
+  * ``` 
+       Comments: [
           {
           id: 1,
           comment: 'i tried this recipe last night it was so good and my family loved it also'
           user_id: 2
           }, .....
-        ] ```
+        ] 
+```
 * POST /comments
   * ```
          {
@@ -76,14 +80,59 @@ Comment Routes:
 BookMark routes:
 
 * GET /bookmarks
+  * ```
+      Bookmarks: [
+               {
+                 id: 1,
+                 owner_id: 1,
+                 bookmark_name: 'MyGOTO',
+                 recipes: [
+                           {recipes that are part of a bookmark},
+                           ..... 
+                          ]
+               }
+     ]
+    ```
 * POST /bookmarks
-* PUT /bookmarks/:id 
-* DELETE /bookmarks/:id 
+  * ```
+          {
+                 id: 1,
+                 owner_id: 1,
+                 bookmark_name: 'MyGOTO',
+          }
+    ```
+* PUT /bookmarks/:id
+  * ```
+          {
+                 id: 1,
+                 owner_id: 1,
+                 bookmark_name: 'My go tos',
+          }
+    ``` 
+* DELETE /bookmarks/:id
+  * ` { message: 'Successfully deleted' } ` 
 
 Likes 
 
 * GET /likes
+  * ```
+       Likes: [
+                 {
+                   id: 1,
+                   user_id: 1,
+                   like: True
+                 }
+              ]
+    ```
 * POST /likes
-* DELETE /likes/:id 
+  * ```
+         {
+            id: 1,
+            user_id: 1,
+            like: True
+          }
+    ```
+* DELETE /likes/:id
+  * ` { message: 'Successfully removed like' } `
 * Not sure if it is necessary:
   * PUT /likes/:id 

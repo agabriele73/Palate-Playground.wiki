@@ -4,3 +4,6 @@ Welcome to the Palate-Playground wiki!
 
 
 # [API Docs](https://github.com/agabriele73/Palate-Playground/wiki/API-Doc)
+
+
+# [DBSchema](https://github.com/agabriele73/Palate-Playground/wiki/DBSCHEMA)

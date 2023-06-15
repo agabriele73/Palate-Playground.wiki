@@ -2,7 +2,7 @@ Recipe Routes:
 
 * GET /recipes
   * ``` 
-  Recipes: [
+      Recipes: [
            {
               id: 1,
               owner_id: 1,

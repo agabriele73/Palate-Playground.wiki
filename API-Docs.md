@@ -75,6 +75,7 @@ Comment Routes:
           id: 1,
           comment: 'I tried this recipe last night it was so good and my family loved it also!!'
           user_id: 2
+          recipe_id: 1
           }
     ```
 * DELETE /comments/:id
@@ -123,7 +124,9 @@ Likes
                  {
                    id: 1,
                    user_id: 1,
-                   like: True
+                   like: True,
+                   recipe_id: 1,
+                   user_id: 1
                  }
               ]
     ```
@@ -132,7 +135,9 @@ Likes
          {
             id: 1,
             user_id: 1,
-            like: True
+            like: True,
+            recipe_id: 1,
+            user_id: 1
           }
     ```
 * DELETE /likes/:id

@@ -13,7 +13,7 @@ Recipe Routes:
               ingredients: '1 whole chicken, 2 tsp of paprika, 8oz of carrots...',
               prep_time: '20 minutes',
               cook_time: '45 minutes',
-              steps_link: 'youtube.com'
+              steps_link: 'youtube.com',
               images: [image.url, ....]
            }....
        ] 

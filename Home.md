@@ -1,3 +1,6 @@
 Welcome to the Palate-Playground wiki!
 
 # [MVP list](https://github.com/agabriele73/Palate-Playground/wiki/MVP-List)
+
+
+# [API Docs](https://github.com/agabriele73/Palate-Playground/wiki/API-Doc)

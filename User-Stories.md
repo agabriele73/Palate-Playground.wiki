@@ -66,19 +66,50 @@
 
 ## Create
 
+* As a logged in user:
+  * I would like to be able to create a book mark through a button in my bookmarks page
+    * on signing up a bookmark is created called "my likes"  where recipes you like will populate
+  * on clicking the button it should open up a modal to create the bookmark, if successful my new bookmark should be displayed in my bookmarks page 
+ * if any errors they should be displayed
+ * each recipe should also display a button "bookmark recipe" to add to bookmarks
+
 ## Read
 
+* As a logged in user:
+  * I would like to be able to navigate to my bookmarks page through a button in my profile drop down
+  * I should be able to see the bookmarks preview card once navigating to it
+   
 ## Update
 
+* As a logged in user: 
+  * when I am in my bookmarks page I would like to see an update button under each preview of bookmarks
+  * when clicking the button a modal should popup with a preloaded form of the bookmarks info
+  * if any errors they should be displayed, on successful submission the changes should be displayed
+
 ## Delete
+
+* As a logged in user: 
+  * when I am in my bookmarks page I would like to see a delete button under each preview of bookmarks
+  * when clicking the button a modal should popup to confirm the deletion
+  * if any errors they should be displayed, on successful deletion the bookmark should not appear in my bookmarks page anymore
 
 # Likes
 
-## Create 
+## Create
+
+* As a logged in user:
+  * I would like to like recipes and when I do like it automatically adds the recipe to "my likes" bookmark
 
 ## Read 
 
+* As a logged in user:
+  * I would like a way to view that I have liked the recipe when I go to the recipe details page
+  * Or I can go to my bookmarks with my auto created bookmark for the recipes that I have liked and all the recipes that I have liked will show up there
+
 ## Delete
+
+* As a logged in user: 
+  * I would like to be able to "unlike" the recipes that I have liked and they will also be removed from the bookmark of my likes
 
 
    

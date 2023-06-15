@@ -7,3 +7,5 @@ Welcome to the Palate-Playground wiki!
 
 
 # [DBSchema](https://github.com/agabriele73/Palate-Playground/wiki/DBSCHEMA)
+
+# [User Stories](https://github.com/agabriele73/Palate-Playground/wiki/User-Stories)

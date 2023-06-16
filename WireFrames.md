@@ -12,5 +12,5 @@
 
 # My Bookmarks Page
 
-![Bookmarks page](https://i.imgur.com/NVSb6Mq.png)
+![Bookmarks page](https://i.imgur.com/dZOxgeE.png)
 

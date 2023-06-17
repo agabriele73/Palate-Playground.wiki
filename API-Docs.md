@@ -56,7 +56,10 @@ Comment Routes:
           id: 1,
           comment: 'i tried this recipe last night it was so good and my family loved it also'
           user_id: 2,
-          recipe_id: 1
+          recipe_id: 1,
+          CommentImages: [
+                { id: 1, img: image.url, comment_id: 1}
+           ]
           }, .....
         ] 
     ```

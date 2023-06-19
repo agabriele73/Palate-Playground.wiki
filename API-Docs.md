@@ -20,6 +20,7 @@ Recipe Routes:
 * POST /recipes
   * ``` 
            {
+              id: 1,
               title: 'Chicken with Roasted Veggies',
               protein: 'Poultry',
               steps: 'first you want to start by cleaning up your chicken....',
@@ -33,6 +34,7 @@ Recipe Routes:
 * PUT /recipes/:id
   * ``` 
            {
+              id: 1,
               title: 'Chicken with Roasted Veggetables',
               protein: 'Poultry',
               steps: 'first you want to start by cleaning up your chicken....',

@@ -10,7 +10,5 @@
 
 ![my recipes page](https://i.imgur.com/NVSb6Mq.png)
 
-# My Bookmarks Page
 
-![Bookmarks page](https://i.imgur.com/dZOxgeE.png)
 

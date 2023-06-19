@@ -21,8 +21,8 @@
   * A logged-in user can update their rating on a recipe.
   * a logged-in user can delete their rating.
 
-## Likes 
+## Favorite
 * A logged-in user can perform the following actions on recipes:
-  * Like a recipe.
+  * Fave a recipe.
   * Update/Delete their likes by unliking.
-  * View whether or not they have liked a recipe.
+  * View all of their favorites.

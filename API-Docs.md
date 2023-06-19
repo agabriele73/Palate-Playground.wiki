@@ -63,7 +63,7 @@ Comment Routes:
           }, .....
         ] 
     ```
-* POST /comments
+* POST recipes/:id/comments
   * ```
          {
           id: 1,
@@ -84,42 +84,7 @@ Comment Routes:
 * DELETE /comments/:id
   * ` { message: 'Successfully deleted' } ` 
 
-BookMark routes:
-
-* GET /bookmarks
-  * ```
-      Bookmarks: [
-               {
-                 id: 1,
-                 owner_id: 1,
-                 bookmark_name: 'MyGOTO',
-                 recipes: [
-                           {recipes that are part of a bookmark},
-                           ..... 
-                          ]
-               }
-     ]
-    ```
-* POST /bookmarks
-  * ```
-          {
-                 id: 1,
-                 owner_id: 1,
-                 bookmark_name: 'MyGOTO',
-          }
-    ```
-* PUT /bookmarks/:id
-  * ```
-          {
-                 id: 1,
-                 owner_id: 1,
-                 bookmark_name: 'My go tos',
-          }
-    ``` 
-* DELETE /bookmarks/:id
-  * ` { message: 'Successfully deleted' } ` 
-
-Likes 
+Like Routes:
 
 * GET /likes
   * ```
@@ -133,7 +98,7 @@ Likes
                  }
               ]
     ```
-* POST /likes
+* POST recipes/:id/likes
   * ```
          {
             id: 1,
@@ -146,4 +111,38 @@ Likes
 * DELETE /likes/:id
   * ` { message: 'Successfully removed like' } `
 * Not sure if it is necessary:
-  * PUT /likes/:id 
+  * PUT /likes/:id
+
+Rating Routes:
+
+* GET /ratings
+  * ``` 
+       Ratings: [
+          {
+          id: 1,
+          rating: 4.5,
+          user_id: 2,
+          recipe_id: 1,
+          }, .....
+        ] 
+    ```
+* POST recipes/:id/ratings
+  * ```
+         {
+          id: 1,
+          rating: 4.5,
+          user_id: 2,
+          recipe_id: 1,
+          }
+    ```
+* PUT /ratings/:id
+  * ```
+         {
+          id: 1,
+          rating: 3.4,
+          user_id: 2,
+          recipe_id: 1,
+          }
+    ```
+* DELETE /ratings/:id
+  * ` { message: 'Successfully deleted' } ` 

@@ -6,9 +6,8 @@ Recipe Routes:
            {
               id: 1,
               owner_id: 1,
-              bookmark_id: 1, /* if not part of book mark will be null */
               title: 'Chicken with Roasted Veggies',
-              protein: 'Poultry',
+              protein: 'Chicken',
               steps: 'first you want to start by cleaning up your chicken....',
               ingredients: '1 whole chicken, 2 tsp of paprika, 8oz of carrots...',
               prep_time: '20 minutes',

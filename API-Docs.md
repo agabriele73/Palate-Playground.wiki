@@ -109,7 +109,7 @@ Favorites Routes:
             user_id: 1
           }
     ```
-* DELETE /likes/:id
+* DELETE /favorites/:id
   * ` { message: 'Successfully removed like' } `
 * Not sure if it is necessary:
   * PUT /likes/:id

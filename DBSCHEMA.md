@@ -1,1 +1,1 @@
-![DBSCHEMA](https://i.imgur.com/WnNwPzk.png)
+![DBSCHEMA](https://i.imgur.com/WzdAVBW.png)

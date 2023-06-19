@@ -25,4 +25,4 @@
 * A logged-in user can perform the following actions on recipes:
   * Like a recipe.
   * Update/Delete their likes by unliking.
-  * View whether or not they have liked a recipe when
+  * View whether or not they have liked a recipe.

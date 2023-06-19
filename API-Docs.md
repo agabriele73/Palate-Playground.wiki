@@ -85,26 +85,26 @@ Comment Routes:
 * DELETE /comments/:id
   * ` { message: 'Successfully deleted' } ` 
 
-Like Routes:
+Favorites Routes:
 
-* GET /likes
+* GET /favorites
   * ```
-       Likes: [
+       Favorites: [
                  {
                    id: 1,
                    user_id: 1,
-                   like: True,
+                   fave: True,
                    recipe_id: 1,
                    user_id: 1
                  }
               ]
     ```
-* POST recipes/:id/likes
+* POST recipes/:id/favorites
   * ```
          {
             id: 1,
             user_id: 1,
-            like: True,
+            fave: True,
             recipe_id: 1,
             user_id: 1
           }

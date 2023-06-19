@@ -14,12 +14,12 @@
   * Any user can view comments, regardless of whether they are logged in.
   * A user can delete their own comments.
 
-## BookMarks
-* A logged-in user can perform the following actions on their bookmarks:
-  * Create new bookmarks.
-  * Update bookmarks by removing recipes.
-  * Delete bookmarks.
-  * Read bookmarks.
+## Rating
+* The following permissions for ratings on recipes:
+  * A logged-in user can rate a recipe
+  * A logged-n user can view their rating on a recipe.
+  * A logged-in user can update their rating on a recipe.
+  * a logged-in user can delete their rating.
 
 ## Likes 
 * A logged-in user can perform the following actions on recipes:

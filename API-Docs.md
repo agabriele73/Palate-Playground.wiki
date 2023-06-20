@@ -32,15 +32,6 @@ Recipe Routes:
            }
     ```
 
-* POST /recipes/:id/images
-  * ```
-       {
-         id: 1,
-         image_url: 'image.url',
-         recipe_id: 1 
-        } 
-
-    ```
 * PUT /recipes/:id
   * ``` 
            {
@@ -57,6 +48,16 @@ Recipe Routes:
     ```
 * DELETE /recipes/:id
   * ` { message: 'Successfully deleted' } `
+
+* POST /recipes/:id/images
+  * ```
+       {
+         id: 1,
+         image_url: 'image.url',
+         recipe_id: 1 
+        } 
+
+    ```
 
 Comment Routes:
 

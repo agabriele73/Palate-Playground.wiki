@@ -127,7 +127,7 @@ Comment Routes:
           }, .....
         ] 
     ```
-* POST recipes/:id/comments
+* POST recipes/:recipe_id/comments
   * ```
          {
           id: 1,
@@ -136,7 +136,7 @@ Comment Routes:
           recipe_id: 1
           }
     ```
-* PUT /comments/:id
+* PUT /comments/:comment_id
   * ```
          {
           id: 1,
@@ -145,7 +145,7 @@ Comment Routes:
           recipe_id: 1
           }
     ```
-* DELETE /comments/:id
+* DELETE /comments/:comment_id
   * ` { message: 'Successfully deleted' } ` 
 
 Favorites Routes:

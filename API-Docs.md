@@ -1,4 +1,4 @@
-Recipe Routes:
+## Recipe Routes:
 
 * GET /recipes
   * ``` 
@@ -111,7 +111,7 @@ Recipe Routes:
 
 
 
-Comment Routes:
+## Comment Routes:
 
 * GET /comments
   * ``` 
@@ -157,7 +157,7 @@ Comment Routes:
 * DELETE /comments/:comment_id
   * ` { message: 'Successfully deleted' } ` 
 
-Favorites Routes:
+## Favorites Routes:
 
 * GET /favorites
   * ```
@@ -186,7 +186,7 @@ Favorites Routes:
 * Not sure if it is necessary:
   * PUT /likes/:id
 
-Rating Routes:
+## Rating Routes:
 
 * GET /ratings
   * ``` 

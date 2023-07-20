@@ -164,7 +164,6 @@
        Favorites: [
                  {
                    id: 1,
-                   user_id: 1,
                    fave: True,
                    recipe_id: 1,
                    user_id: 1
@@ -175,7 +174,6 @@
   * ```
          {
             id: 1,
-            user_id: 1,
             fave: True,
             recipe_id: 1,
             user_id: 1

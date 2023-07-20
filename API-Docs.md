@@ -166,7 +166,9 @@
                    id: 1,
                    fave: True,
                    recipe_id: 1,
-                   user_id: 1
+                   user_id: 1,
+                   recipe: [{.... recipe details}],
+                   ownerL [ 'Demo' ]
                  }
               ]
     ```

@@ -21,7 +21,7 @@
   * a logged-in user can delete their rating.
 
 ## Favorite
-* A logged-in user can perform the following actions on recipes:
+* The following permissions for favoring recipes:
   * Fave a recipe.
   * Delete their likes by unliking.
-  * View all of their favorites.
+  * View if they have favored.

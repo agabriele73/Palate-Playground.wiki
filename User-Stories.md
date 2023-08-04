@@ -86,14 +86,20 @@ including the new one
 # Favorites
 
 ## Create
+* As a logged-in user:
+  * I would like to see a heart icon that is not filled in when I have not favored the recipe.
+    * if I click on the heart outline it should open a modal that asks me if I'm sure I want to add the recipe to my favorites.
+
+
+## Read
+* As a logged-in user:
+  * I would like to see the heart icon that is filled in if I have favored the recipe.
 
 
 
-## Read 
-
-
-
-## Delete/Update
+## Delete
+* As a logged-in user:
+  * When I click on the filled-in heart icon it opens up a modal asking me to confirm that I would like to remove my favorite from the recipe.
 
 
 

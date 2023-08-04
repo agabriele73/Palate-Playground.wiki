@@ -17,12 +17,11 @@
 ## Rating
 * The following permissions for ratings on recipes:
   * A logged-in user can rate a recipe
-  * A logged-n user can view their rating on a recipe.
-  * A logged-in user can update their rating on a recipe.
+  * A logged-in user can view their ratings.
   * a logged-in user can delete their rating.
 
 ## Favorite
 * A logged-in user can perform the following actions on recipes:
   * Fave a recipe.
-  * Update/Delete their likes by unliking.
+  * Delete their likes by unliking.
   * View all of their favorites.
